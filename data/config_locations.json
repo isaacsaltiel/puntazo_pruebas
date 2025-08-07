@@ -1,0 +1,21 @@
+{
+  "locaciones": [
+    {
+      "id": "Scorpion",
+      "nombre": "Scorpion",
+      "cancha": [
+        {
+          "id": "Cancha1",
+          "nombre": "Cancha 1",
+          "lados": [
+            {
+              "id": "LadoA",
+              "nombre": "Lado A",
+              "json_url": "https://raw.githubusercontent.com/isaacsaltiel/puntazo_web_v2/refs/heads/master/data/Locaciones/Scorpion/Cancha1/LadoA/videos_recientes.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
